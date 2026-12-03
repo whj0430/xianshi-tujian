@@ -1,35 +1,980 @@
 [
-  {"name":"剑青云 · 201612617185371","sect":"青云","tag":"女号 · 转职候选","price":500,"reference":500,"summary":"7881 · 瑶光沁雪 · 风华值 34,970","detail":"详情：性别女；卖家称「自带2个转职道具」。具体名称、所在角色及能否转合欢请验号确认。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"7881","server":"瑶光沁雪","gender":"女","profession":"剑青云","category":"转职候选","accountId":"201612617185371","fenghua":34970,"url":"https://search.7881.com/201612617185371.html","referenceEstimated":false,"nuwaUsed":6,"nuwaUnused":1,"nuwaNote":"7881详情：按剑青云详情统计，未合计其他角色。"},
-  {"name":"月合欢 · ZXFYD5","sect":"合欢","tag":"女号 · 瑶光沁雪","price":700,"reference":700,"summary":"盼之 · 瑶光沁雪 · 风华值 27,256","detail":"平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"瑶光沁雪","gender":"女","profession":"月合欢","category":"合欢","accountId":"ZXFYD5","fenghua":27256,"url":"https://www.pzds.com/goodsDetails/ZXFYD5/6","referenceEstimated":false,"nuwaUsed":8,"nuwaNote":"盼之列表：已用女娲石8（不含染发）。"},
-  {"name":"月合欢 · ZX2QBM","sect":"合欢","tag":"女号 · 瑶光沁雪","price":600,"reference":600,"summary":"盼之 · 瑶光沁雪 · 风华值 21,570","detail":"平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"瑶光沁雪","gender":"女","profession":"月合欢","category":"合欢","accountId":"ZX2QBM","fenghua":21570,"url":"https://www.pzds.com/goodsDetails/ZX2QBM/6","referenceEstimated":false,"nuwaUsed":6,"nuwaNote":"盼之列表：已用女娲石6（不含染发）。"},
-  {"name":"月合欢 · 201612618492709","sect":"合欢","tag":"女号 · 瑶光沁雪","price":450,"reference":450,"summary":"7881 · 瑶光沁雪 · 风华值 10,950","detail":"详情标明性别为女。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"7881","server":"瑶光沁雪","gender":"女","profession":"月合欢","category":"合欢","accountId":"201612618492709","fenghua":10950,"url":"https://search.7881.com/201612618492709.html","referenceEstimated":false,"nuwaUsed":5,"nuwaUnused":0,"nuwaNote":"7881详情：月合欢剩余为0；卖家另述焚香还有1颗，不计入。"},
-  {"name":"影合欢 · ZX6CGY","sect":"合欢","tag":"女号 · 瑶光沁雪","price":500,"reference":500,"summary":"盼之 · 瑶光沁雪 · 风华值 8,025","detail":"平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"瑶光沁雪","gender":"女","profession":"影合欢","category":"合欢","accountId":"ZX6CGY","fenghua":8025,"url":"https://www.pzds.com/goodsDetails/ZX6CGY/6","referenceEstimated":false,"nuwaUsed":2,"nuwaNote":"盼之列表：已用女娲石2（不含染发）。"},
-  {"name":"影合欢 · ZXAFPM","sect":"合欢","tag":"女号 · 瑶光沁雪","price":220,"reference":220,"summary":"盼之 · 瑶光沁雪 · 风华值 6,822","detail":"平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"瑶光沁雪","gender":"女","profession":"影合欢","category":"合欢","accountId":"ZXAFPM","fenghua":6822,"url":"https://www.pzds.com/goodsDetails/ZXAFPM/6","referenceEstimated":false},
-  {"name":"月合欢 · 1616060377580020944","sect":"合欢","tag":"女号 · 瑶光沁雪","price":500,"reference":500,"summary":"螃蟹 · 瑶光沁雪 · 风华值 6,159","detail":"性别、区服及职业来自平台列表字段。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"螃蟹","server":"瑶光沁雪","gender":"女","profession":"月合欢","category":"合欢","accountId":"1616060377580020944","fenghua":6159,"url":"https://www.pxb7.com/product/1616060377580020944/1","referenceEstimated":false,"nuwaUnused":1,"nuwaNote":"螃蟹列表：未用女娲石1颗。"},
-  {"name":"月合欢 · ZX5NDR","sect":"合欢","tag":"女号 · 瑶光沁雪","price":250,"reference":250,"summary":"盼之 · 瑶光沁雪 · 风华值 4,317","detail":"平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"瑶光沁雪","gender":"女","profession":"月合欢","category":"合欢","accountId":"ZX5NDR","fenghua":4317,"url":"https://www.pzds.com/goodsDetails/ZX5NDR/6","referenceEstimated":false},
-  {"name":"月合欢 · 1605067451269502359","sect":"合欢","tag":"女号 · 瑶光沁雪","price":520,"reference":520,"summary":"螃蟹 · 瑶光沁雪 · 风华值 3,883","detail":"性别、区服及职业来自平台列表字段。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"螃蟹","server":"瑶光沁雪","gender":"女","profession":"月合欢","category":"合欢","accountId":"1605067451269502359","fenghua":3883,"url":"https://www.pxb7.com/product/1605067451269502359/1","referenceEstimated":false,"nuwaUnused":1,"nuwaNote":"螃蟹列表：未用女娲石1颗。"},
-  {"name":"影合欢 · ZXGN5M","sect":"合欢","tag":"女号 · 瑶光沁雪","price":675,"reference":675,"summary":"盼之 · 瑶光沁雪 · 风华值 3,824","detail":"平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"瑶光沁雪","gender":"女","profession":"影合欢","category":"合欢","accountId":"ZXGN5M","fenghua":3824,"url":"https://www.pzds.com/goodsDetails/ZXGN5M/6","referenceEstimated":false,"nuwaUnused":1,"nuwaNote":"盼之列表：未用女娲石1。"},
-  {"name":"月合欢 · ZXGPTC","sect":"合欢","tag":"女号 · 瑶光沁雪","price":350,"reference":350,"summary":"盼之 · 瑶光沁雪 · 风华值 3,562","detail":"平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"瑶光沁雪","gender":"女","profession":"月合欢","category":"合欢","accountId":"ZXGPTC","fenghua":3562,"url":"https://www.pzds.com/goodsDetails/ZXGPTC/6","referenceEstimated":false},
-  {"name":"影合欢 · ZXG9SB","sect":"合欢","tag":"女号 · 唯我独尊","price":300,"reference":300,"summary":"盼之 · 唯我独尊 · 风华值 3,473","detail":"平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"唯我独尊","gender":"女","profession":"影合欢","category":"合欢","accountId":"ZXG9SB","fenghua":3473,"url":"https://www.pzds.com/goodsDetails/ZXG9SB/6","referenceEstimated":false,"nuwaUnused":1,"nuwaNote":"盼之列表：未用女娲石1。"},
-  {"name":"月合欢 · ZXBL49","sect":"合欢","tag":"女号 · 瑶光沁雪","price":320,"reference":320,"summary":"盼之 · 瑶光沁雪 · 风华值 2,886","detail":"平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"瑶光沁雪","gender":"女","profession":"月合欢","category":"合欢","accountId":"ZXBL49","fenghua":2886,"url":"https://www.pzds.com/goodsDetails/ZXBL49/6","referenceEstimated":false},
-  {"name":"影合欢 · ZX19QP","sect":"合欢","tag":"女号 · 瑶光沁雪","price":399,"reference":399,"summary":"盼之 · 瑶光沁雪 · 风华值 2,818","detail":"平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"瑶光沁雪","gender":"女","profession":"影合欢","category":"合欢","accountId":"ZX19QP","fenghua":2818,"url":"https://www.pzds.com/goodsDetails/ZX19QP/6","referenceEstimated":false},
-  {"name":"影合欢 · ZX432R","sect":"合欢","tag":"女号 · 瑶光沁雪","price":550,"reference":550,"summary":"盼之 · 瑶光沁雪 · 风华值 2,497","detail":"平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"瑶光沁雪","gender":"女","profession":"影合欢","category":"合欢","accountId":"ZX432R","fenghua":2497,"url":"https://www.pzds.com/goodsDetails/ZX432R/6","referenceEstimated":false},
-  {"name":"影合欢 · ZX7T35","sect":"合欢","tag":"女号 · 唯我独尊","price":400,"reference":400,"summary":"盼之 · 唯我独尊 · 风华值 2,483","detail":"平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"唯我独尊","gender":"女","profession":"影合欢","category":"合欢","accountId":"ZX7T35","fenghua":2483,"url":"https://www.pzds.com/goodsDetails/ZX7T35/6","referenceEstimated":false},
-  {"name":"影合欢 · ZX2NQB","sect":"合欢","tag":"女号 · 瑶光沁雪","price":370,"reference":370,"summary":"盼之 · 瑶光沁雪 · 风华值 2,481","detail":"平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"瑶光沁雪","gender":"女","profession":"影合欢","category":"合欢","accountId":"ZX2NQB","fenghua":2481,"url":"https://www.pzds.com/goodsDetails/ZX2NQB/6","referenceEstimated":false},
-  {"name":"影合欢 · ZX0P79","sect":"合欢","tag":"女号 · 瑶光沁雪","price":577,"reference":577,"summary":"盼之 · 瑶光沁雪 · 风华值 2,388","detail":"平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"瑶光沁雪","gender":"女","profession":"影合欢","category":"合欢","accountId":"ZX0P79","fenghua":2388,"url":"https://www.pzds.com/goodsDetails/ZX0P79/6","referenceEstimated":false},
-  {"name":"影合欢 · ZX1BJX","sect":"合欢","tag":"女号 · 瑶光沁雪","price":500,"reference":500,"summary":"盼之 · 瑶光沁雪 · 风华值 2,357","detail":"平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"瑶光沁雪","gender":"女","profession":"影合欢","category":"合欢","accountId":"ZX1BJX","fenghua":2357,"url":"https://www.pzds.com/goodsDetails/ZX1BJX/6","referenceEstimated":false},
-  {"name":"影合欢 · ZX67A8","sect":"合欢","tag":"女号 · 瑶光沁雪","price":350,"reference":350,"summary":"盼之 · 瑶光沁雪 · 风华值 2,331","detail":"平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"瑶光沁雪","gender":"女","profession":"影合欢","category":"合欢","accountId":"ZX67A8","fenghua":2331,"url":"https://www.pzds.com/goodsDetails/ZX67A8/6","referenceEstimated":false},
-  {"name":"影合欢 · ZXBQJB","sect":"合欢","tag":"女号 · 瑶光沁雪","price":350,"reference":350,"summary":"盼之 · 瑶光沁雪 · 风华值 1,918","detail":"平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"瑶光沁雪","gender":"女","profession":"影合欢","category":"合欢","accountId":"ZXBQJB","fenghua":1918,"url":"https://www.pzds.com/goodsDetails/ZXBQJB/6","referenceEstimated":false},
-  {"name":"月合欢 · ZXGQV5","sect":"合欢","tag":"女号 · 瑶光沁雪","price":499,"reference":499,"summary":"盼之 · 瑶光沁雪 · 风华值 1,607","detail":"平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"瑶光沁雪","gender":"女","profession":"月合欢","category":"合欢","accountId":"ZXGQV5","fenghua":1607,"url":"https://www.pzds.com/goodsDetails/ZXGQV5/6","referenceEstimated":false},
-  {"name":"影合欢 · ZX5ZP6","sect":"合欢","tag":"女号 · 瑶光沁雪","price":500,"reference":500,"summary":"盼之 · 瑶光沁雪 · 风华值 1,323","detail":"平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"瑶光沁雪","gender":"女","profession":"影合欢","category":"合欢","accountId":"ZX5ZP6","fenghua":1323,"url":"https://www.pzds.com/goodsDetails/ZX5ZP6/6","referenceEstimated":false},
-  {"name":"影合欢 · ZX5VUH","sect":"合欢","tag":"女号 · 唯我独尊","price":250,"reference":250,"summary":"盼之 · 唯我独尊 · 风华值 1,311","detail":"平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"唯我独尊","gender":"女","profession":"影合欢","category":"合欢","accountId":"ZX5VUH","fenghua":1311,"url":"https://www.pzds.com/goodsDetails/ZX5VUH/6","referenceEstimated":false},
-  {"name":"月合欢 · ZXC2WX","sect":"合欢","tag":"女号 · 瑶光沁雪","price":550,"reference":550,"summary":"盼之 · 瑶光沁雪 · 风华值 1,019","detail":"平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"瑶光沁雪","gender":"女","profession":"月合欢","category":"合欢","accountId":"ZXC2WX","fenghua":1019,"url":"https://www.pzds.com/goodsDetails/ZXC2WX/6","referenceEstimated":false},
-  {"name":"影合欢 · ZXDVQG","sect":"合欢","tag":"女号 · 瑶光沁雪","price":304,"reference":304,"summary":"盼之 · 瑶光沁雪 · 风华值 695","detail":"平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"瑶光沁雪","gender":"女","profession":"影合欢","category":"合欢","accountId":"ZXDVQG","fenghua":695,"url":"https://www.pzds.com/goodsDetails/ZXDVQG/6","referenceEstimated":false},
-  {"name":"影合欢 · ZXEN14","sect":"合欢","tag":"女号 · 瑶光沁雪","price":300,"reference":300,"summary":"盼之 · 瑶光沁雪 · 风华值 647","detail":"平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"瑶光沁雪","gender":"女","profession":"影合欢","category":"合欢","accountId":"ZXEN14","fenghua":647,"url":"https://www.pzds.com/goodsDetails/ZXEN14/6","referenceEstimated":false},
-  {"name":"影合欢 · ZX7B7D","sect":"合欢","tag":"女号 · 瑶光沁雪","price":600,"reference":600,"summary":"盼之 · 瑶光沁雪 · 风华值 607","detail":"平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"瑶光沁雪","gender":"女","profession":"影合欢","category":"合欢","accountId":"ZX7B7D","fenghua":607,"url":"https://www.pzds.com/goodsDetails/ZX7B7D/6","referenceEstimated":false},
-  {"name":"影合欢 · ZX1GJE","sect":"合欢","tag":"女号 · 唯我独尊","price":250,"reference":250,"summary":"盼之 · 唯我独尊 · 风华值 355","detail":"平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"唯我独尊","gender":"女","profession":"影合欢","category":"合欢","accountId":"ZX1GJE","fenghua":355,"url":"https://www.pzds.com/goodsDetails/ZX1GJE/6","referenceEstimated":false},
-  {"name":"影合欢 · 201612578767601","sect":"合欢","tag":"女号 · 瑶光沁雪","price":200,"reference":200,"summary":"7881 · 瑶光沁雪 · 风华值 86","detail":"详情标明性别为女。卖家描述还有一个男青云，排名取女合欢。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"7881","server":"瑶光沁雪","gender":"女","profession":"影合欢","category":"合欢","accountId":"201612578767601","fenghua":86,"url":"https://search.7881.com/201612578767601.html","referenceEstimated":false,"nuwaUsed":0,"nuwaUnused":1,"nuwaNote":"7881详情：影合欢标明未使用；卖家称男青云、女合欢各有1颗，此处仅计女合欢。"},
-  {"name":"合欢 · ZX87N4","sect":"合欢","tag":"女号 · 瑶光沁雪","price":400,"reference":400,"summary":"盼之 · 瑶光沁雪 · 平台未标风华值","detail":"平台列表按「女＋合欢」筛选；未见明确风华值，不采用星元等数值。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"瑶光沁雪","gender":"女","profession":"合欢","category":"合欢","accountId":"ZX87N4","fenghua":null,"url":"https://www.pzds.com/goodsDetails/ZX87N4/6","referenceEstimated":false},
-  {"name":"合欢 · ZX9XHL","sect":"合欢","tag":"女号 · 瑶光沁雪","price":500,"reference":500,"summary":"盼之 · 瑶光沁雪 · 平台未标风华值","detail":"平台列表按「女＋合欢」筛选；未见明确风华值，不采用星元等数值。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"瑶光沁雪","gender":"女","profession":"合欢","category":"合欢","accountId":"ZX9XHL","fenghua":null,"url":"https://www.pzds.com/goodsDetails/ZX9XHL/6","referenceEstimated":false},
-  {"name":"合欢 · ZX5Y7S","sect":"合欢","tag":"女号 · 唯我独尊","price":555,"reference":555,"summary":"盼之 · 唯我独尊 · 平台未标风华值","detail":"平台列表按「女＋合欢」筛选；未见明确风华值，不采用星元等数值。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。","platform":"盼之","server":"唯我独尊","gender":"女","profession":"合欢","category":"合欢","accountId":"ZX5Y7S","fenghua":null,"url":"https://www.pzds.com/goodsDetails/ZX5Y7S/6","referenceEstimated":false}
+  {
+    "name": "剑青云 · 201612617185371",
+    "sect": "青云",
+    "tag": "女号 · 转职候选",
+    "price": 500,
+    "reference": 500,
+    "summary": "7881 · 瑶光沁雪 · 风华值 34,970",
+    "detail": "详情：性别女；卖家称「自带2个转职道具」。具体名称、所在角色及能否转合欢请验号确认。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "7881",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "剑青云",
+    "category": "转职候选",
+    "accountId": "201612617185371",
+    "fenghua": 34970,
+    "url": "https://search.7881.com/201612617185371.html",
+    "referenceEstimated": false,
+    "nuwaUsed": 6,
+    "nuwaUnused": 1,
+    "nuwaNote": "7881详情：按剑青云详情统计，未合计其他角色。",
+    "coverUrl": "https://userpic.7881.com/temporary/goods/v1/2026/index_v2_1_201612617185371.png?x-oss-process=style/cover&random=201612617185371.1794761002721.0.32810404724112474",
+    "coverLocal": "covers/201612617185371.jpg",
+    "coverFiles": [
+      "covers/201612617185371.jpg"
+    ],
+    "coverGallery": [
+      "https://userpic.7881.com/temporary/goods/v1/2026/index_v2_1_201612617185371.png?x-oss-process=style/cover&random=201612617185371.1794761002721.0.32810404724112474"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://userpic.7881.com/temporary/goods/v1/2026/index_v2_1_201612617185371.png?x-oss-process=style/cover&random=201612617185371.1794761002721.0.32810404724112474",
+    "coverSource": "7881"
+  },
+  {
+    "name": "月合欢 · ZXFYD5",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 700,
+    "reference": 700,
+    "summary": "盼之 · 瑶光沁雪 · 风华值 27,256",
+    "detail": "平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "月合欢",
+    "category": "合欢",
+    "accountId": "ZXFYD5",
+    "fenghua": 27256,
+    "url": "https://www.pzds.com/goodsDetails/ZXFYD5/6",
+    "referenceEstimated": false,
+    "nuwaUsed": 8,
+    "nuwaNote": "盼之列表：已用女娲石8（不含染发）。",
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/shotscript/script/8862534054363402240/8862534054363402240_1788865399225_cover.png?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZXFYD5.jpg",
+    "coverFiles": [
+      "covers/ZXFYD5.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/shotscript/script/8862534054363402240/8862534054363402240_1788865399225_cover.png?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/shotscript/script/8862534054363402240/8862534054363402240_1788865399225_cover.png?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "月合欢 · ZX2QBM",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 600,
+    "reference": 600,
+    "summary": "盼之 · 瑶光沁雪 · 风华值 21,570",
+    "detail": "平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "月合欢",
+    "category": "合欢",
+    "accountId": "ZX2QBM",
+    "fenghua": 21570,
+    "url": "https://www.pzds.com/goodsDetails/ZX2QBM/6",
+    "referenceEstimated": false,
+    "nuwaUsed": 6,
+    "nuwaNote": "盼之列表：已用女娲石6（不含染发）。",
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/shotscript/script/8859962397530656768/8859962397530656768_1788252267947_cover.png?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZX2QBM.jpg",
+    "coverFiles": [
+      "covers/ZX2QBM.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/shotscript/script/8859962397530656768/8859962397530656768_1788252267947_cover.png?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/shotscript/script/8859962397530656768/8859962397530656768_1788252267947_cover.png?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "月合欢 · 201612618492709",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 450,
+    "reference": 450,
+    "summary": "7881 · 瑶光沁雪 · 风华值 10,950",
+    "detail": "详情标明性别为女。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "7881",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "月合欢",
+    "category": "合欢",
+    "accountId": "201612618492709",
+    "fenghua": 10950,
+    "url": "https://search.7881.com/201612618492709.html",
+    "referenceEstimated": false,
+    "nuwaUsed": 5,
+    "nuwaUnused": 0,
+    "nuwaNote": "7881详情：月合欢剩余为0；卖家另述焚香还有1颗，不计入。",
+    "coverUrl": "https://userpic.7881.com/temporary/goods/v1/2026/index_v2_1_201612618492709.png?x-oss-process=style/cover&random=201612618492709.1784798751031.0.05678713602131691",
+    "coverLocal": "covers/201612618492709.jpg",
+    "coverFiles": [
+      "covers/201612618492709.jpg"
+    ],
+    "coverGallery": [
+      "https://userpic.7881.com/temporary/goods/v1/2026/index_v2_1_201612618492709.png?x-oss-process=style/cover&random=201612618492709.1784798751031.0.05678713602131691"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://userpic.7881.com/temporary/goods/v1/2026/index_v2_1_201612618492709.png?x-oss-process=style/cover&random=201612618492709.1784798751031.0.05678713602131691",
+    "coverSource": "7881"
+  },
+  {
+    "name": "影合欢 · ZX6CGY",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 500,
+    "reference": 500,
+    "summary": "盼之 · 瑶光沁雪 · 风华值 8,025",
+    "detail": "平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "影合欢",
+    "category": "合欢",
+    "accountId": "ZX6CGY",
+    "fenghua": 8025,
+    "url": "https://www.pzds.com/goodsDetails/ZX6CGY/6",
+    "referenceEstimated": false,
+    "nuwaUsed": 2,
+    "nuwaNote": "盼之列表：已用女娲石2（不含染发）。",
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/cover/20250426/tools_sYwDHuip_1745639241857.jpg?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZX6CGY.jpg",
+    "coverFiles": [
+      "covers/ZX6CGY.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/cover/20250426/tools_sYwDHuip_1745639241857.jpg?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/cover/20250426/tools_sYwDHuip_1745639241857.jpg?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "影合欢 · ZXAFPM",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 220,
+    "reference": 220,
+    "summary": "盼之 · 瑶光沁雪 · 风华值 6,822",
+    "detail": "平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "影合欢",
+    "category": "合欢",
+    "accountId": "ZXAFPM",
+    "fenghua": 6822,
+    "url": "https://www.pzds.com/goodsDetails/ZXAFPM/6",
+    "referenceEstimated": false,
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/cover/20251121/tools_Urc0hK9F_1763724479420.jpg?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZXAFPM.jpg",
+    "coverFiles": [
+      "covers/ZXAFPM.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/cover/20251121/tools_Urc0hK9F_1763724479420.jpg?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/cover/20251121/tools_Urc0hK9F_1763724479420.jpg?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "月合欢 · 1616060377580020944",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 500,
+    "reference": 500,
+    "summary": "螃蟹 · 瑶光沁雪 · 风华值 6,159",
+    "detail": "性别、区服及职业来自平台列表字段。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "螃蟹",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "月合欢",
+    "category": "合欢",
+    "accountId": "1616060377580020944",
+    "fenghua": 6159,
+    "url": "https://www.pxb7.com/product/1616060377580020944/1",
+    "referenceEstimated": false,
+    "nuwaUnused": 1,
+    "nuwaNote": "螃蟹列表：未用女娲石1颗。",
+    "coverFiles": [
+      "covers/1616060377580020944.jpg"
+    ],
+    "coverLocal": "covers/1616060377580020944.jpg",
+    "coverRemote": "https://public-image.pxb7.com/AutoGame/AutoGameMainContent/2015/161605909766150/1-0_modify.png",
+    "coverGallery": [
+      "https://public-image.pxb7.com/AutoGame/AutoGameMainContent/2015/161605909766150/1-0_modify.png"
+    ],
+    "coverCount": 1,
+    "coverSource": "螃蟹"
+  },
+  {
+    "name": "月合欢 · ZX5NDR",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 250,
+    "reference": 250,
+    "summary": "盼之 · 瑶光沁雪 · 风华值 4,317",
+    "detail": "平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "月合欢",
+    "category": "合欢",
+    "accountId": "ZX5NDR",
+    "fenghua": 4317,
+    "url": "https://www.pzds.com/goodsDetails/ZX5NDR/6",
+    "referenceEstimated": false,
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/detail/20250710/default_686f2275e4b0aab8ca55f65c.png?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZX5NDR.jpg",
+    "coverFiles": [
+      "covers/ZX5NDR.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/detail/20250710/default_686f2275e4b0aab8ca55f65c.png?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/detail/20250710/default_686f2275e4b0aab8ca55f65c.png?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "月合欢 · 1605067451269502359",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 520,
+    "reference": 520,
+    "summary": "螃蟹 · 瑶光沁雪 · 风华值 3,883",
+    "detail": "性别、区服及职业来自平台列表字段。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "螃蟹",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "月合欢",
+    "category": "合欢",
+    "accountId": "1605067451269502359",
+    "fenghua": 3883,
+    "url": "https://www.pxb7.com/product/1605067451269502359/1",
+    "referenceEstimated": false,
+    "nuwaUnused": 1,
+    "nuwaNote": "螃蟹列表：未用女娲石1颗。",
+    "coverFiles": [
+      "covers/1605067451269502359.jpg"
+    ],
+    "coverLocal": "covers/1605067451269502359.jpg",
+    "coverRemote": "https://public-image.pxb7.com/AutoGame/AutoGameMainContent/2015/161605909766150/1-0_modify.png",
+    "coverGallery": [
+      "https://public-image.pxb7.com/AutoGame/AutoGameMainContent/2015/161605909766150/1-0_modify.png"
+    ],
+    "coverCount": 1,
+    "coverSource": "螃蟹"
+  },
+  {
+    "name": "影合欢 · ZXGN5M",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 675,
+    "reference": 675,
+    "summary": "盼之 · 瑶光沁雪 · 风华值 3,824",
+    "detail": "平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "影合欢",
+    "category": "合欢",
+    "accountId": "ZXGN5M",
+    "fenghua": 3824,
+    "url": "https://www.pzds.com/goodsDetails/ZXGN5M/6",
+    "referenceEstimated": false,
+    "nuwaUnused": 1,
+    "nuwaNote": "盼之列表：未用女娲石1。",
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/cover/20250408/tools_3gTbrPWG_1744079397213.jpg?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZXGN5M.jpg",
+    "coverFiles": [
+      "covers/ZXGN5M.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/cover/20250408/tools_3gTbrPWG_1744079397213.jpg?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/cover/20250408/tools_3gTbrPWG_1744079397213.jpg?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "月合欢 · ZXGPTC",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 350,
+    "reference": 350,
+    "summary": "盼之 · 瑶光沁雪 · 风华值 3,562",
+    "detail": "平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "月合欢",
+    "category": "合欢",
+    "accountId": "ZXGPTC",
+    "fenghua": 3562,
+    "url": "https://www.pzds.com/goodsDetails/ZXGPTC/6",
+    "referenceEstimated": false,
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/cover/20250329/tools_yzW7H9sM_1743179279643.jpg?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZXGPTC.jpg",
+    "coverFiles": [
+      "covers/ZXGPTC.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/cover/20250329/tools_yzW7H9sM_1743179279643.jpg?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/cover/20250329/tools_yzW7H9sM_1743179279643.jpg?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "影合欢 · ZXG9SB",
+    "sect": "合欢",
+    "tag": "女号 · 唯我独尊",
+    "price": 300,
+    "reference": 300,
+    "summary": "盼之 · 唯我独尊 · 风华值 3,473",
+    "detail": "平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "唯我独尊",
+    "gender": "女",
+    "profession": "影合欢",
+    "category": "合欢",
+    "accountId": "ZXG9SB",
+    "fenghua": 3473,
+    "url": "https://www.pzds.com/goodsDetails/ZXG9SB/6",
+    "referenceEstimated": false,
+    "nuwaUnused": 1,
+    "nuwaNote": "盼之列表：未用女娲石1。",
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/cover/20251220/tools_PwXEfWGk_1766209103268.jpg?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZXG9SB.jpg",
+    "coverFiles": [
+      "covers/ZXG9SB.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/cover/20251220/tools_PwXEfWGk_1766209103268.jpg?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/cover/20251220/tools_PwXEfWGk_1766209103268.jpg?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "月合欢 · ZXBL49",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 320,
+    "reference": 320,
+    "summary": "盼之 · 瑶光沁雪 · 风华值 2,886",
+    "detail": "平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "月合欢",
+    "category": "合欢",
+    "accountId": "ZXBL49",
+    "fenghua": 2886,
+    "url": "https://www.pzds.com/goodsDetails/ZXBL49/6",
+    "referenceEstimated": false,
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/cover/20250329/tools_lL3wjqa5_1743253292326.jpg?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZXBL49.jpg",
+    "coverFiles": [
+      "covers/ZXBL49.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/cover/20250329/tools_lL3wjqa5_1743253292326.jpg?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/cover/20250329/tools_lL3wjqa5_1743253292326.jpg?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "影合欢 · ZX19QP",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 399,
+    "reference": 399,
+    "summary": "盼之 · 瑶光沁雪 · 风华值 2,818",
+    "detail": "平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "影合欢",
+    "category": "合欢",
+    "accountId": "ZX19QP",
+    "fenghua": 2818,
+    "url": "https://www.pzds.com/goodsDetails/ZX19QP/6",
+    "referenceEstimated": false,
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/cover/20250327/tools_wcWKRiGN_1743090870005.jpg?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZX19QP.jpg",
+    "coverFiles": [
+      "covers/ZX19QP.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/cover/20250327/tools_wcWKRiGN_1743090870005.jpg?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/cover/20250327/tools_wcWKRiGN_1743090870005.jpg?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "影合欢 · ZX432R",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 550,
+    "reference": 550,
+    "summary": "盼之 · 瑶光沁雪 · 风华值 2,497",
+    "detail": "平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "影合欢",
+    "category": "合欢",
+    "accountId": "ZX432R",
+    "fenghua": 2497,
+    "url": "https://www.pzds.com/goodsDetails/ZX432R/6",
+    "referenceEstimated": false,
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/cover/20250302/tools_6CT18rLp_1740921361437.jpg?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZX432R.jpg",
+    "coverFiles": [
+      "covers/ZX432R.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/cover/20250302/tools_6CT18rLp_1740921361437.jpg?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/cover/20250302/tools_6CT18rLp_1740921361437.jpg?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "影合欢 · ZX7T35",
+    "sect": "合欢",
+    "tag": "女号 · 唯我独尊",
+    "price": 400,
+    "reference": 400,
+    "summary": "盼之 · 唯我独尊 · 风华值 2,483",
+    "detail": "平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "唯我独尊",
+    "gender": "女",
+    "profession": "影合欢",
+    "category": "合欢",
+    "accountId": "ZX7T35",
+    "fenghua": 2483,
+    "url": "https://www.pzds.com/goodsDetails/ZX7T35/6",
+    "referenceEstimated": false,
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/cover/20250407/tools_88fFwqdk_1743993914383.jpg?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZX7T35.jpg",
+    "coverFiles": [
+      "covers/ZX7T35.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/cover/20250407/tools_88fFwqdk_1743993914383.jpg?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/cover/20250407/tools_88fFwqdk_1743993914383.jpg?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "影合欢 · ZX2NQB",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 370,
+    "reference": 370,
+    "summary": "盼之 · 瑶光沁雪 · 风华值 2,481",
+    "detail": "平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "影合欢",
+    "category": "合欢",
+    "accountId": "ZX2NQB",
+    "fenghua": 2481,
+    "url": "https://www.pzds.com/goodsDetails/ZX2NQB/6",
+    "referenceEstimated": false,
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/cover/20250407/tools_0PwXEfWG_1743992024022.jpg?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZX2NQB.jpg",
+    "coverFiles": [
+      "covers/ZX2NQB.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/cover/20250407/tools_0PwXEfWG_1743992024022.jpg?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/cover/20250407/tools_0PwXEfWG_1743992024022.jpg?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "影合欢 · ZX0P79",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 577,
+    "reference": 577,
+    "summary": "盼之 · 瑶光沁雪 · 风华值 2,388",
+    "detail": "平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "影合欢",
+    "category": "合欢",
+    "accountId": "ZX0P79",
+    "fenghua": 2388,
+    "url": "https://www.pzds.com/goodsDetails/ZX0P79/6",
+    "referenceEstimated": false,
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/cover/20250323/tools_D4HibPWG_1742743578955.jpg?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZX0P79.jpg",
+    "coverFiles": [
+      "covers/ZX0P79.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/cover/20250323/tools_D4HibPWG_1742743578955.jpg?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/cover/20250323/tools_D4HibPWG_1742743578955.jpg?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "影合欢 · ZX1BJX",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 500,
+    "reference": 500,
+    "summary": "盼之 · 瑶光沁雪 · 风华值 2,357",
+    "detail": "平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "影合欢",
+    "category": "合欢",
+    "accountId": "ZX1BJX",
+    "fenghua": 2357,
+    "url": "https://www.pzds.com/goodsDetails/ZX1BJX/6",
+    "referenceEstimated": false,
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/cover/20250330/tools_DOFSQqhR_1743319035312.jpg?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZX1BJX.jpg",
+    "coverFiles": [
+      "covers/ZX1BJX.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/cover/20250330/tools_DOFSQqhR_1743319035312.jpg?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/cover/20250330/tools_DOFSQqhR_1743319035312.jpg?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "影合欢 · ZX67A8",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 350,
+    "reference": 350,
+    "summary": "盼之 · 瑶光沁雪 · 风华值 2,331",
+    "detail": "平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "影合欢",
+    "category": "合欢",
+    "accountId": "ZX67A8",
+    "fenghua": 2331,
+    "url": "https://www.pzds.com/goodsDetails/ZX67A8/6",
+    "referenceEstimated": false,
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/detail/20250505/default_681891a2e4b03063a4dc389f.jpg?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZX67A8.jpg",
+    "coverFiles": [
+      "covers/ZX67A8.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/detail/20250505/default_681891a2e4b03063a4dc389f.jpg?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/detail/20250505/default_681891a2e4b03063a4dc389f.jpg?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "影合欢 · ZXBQJB",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 350,
+    "reference": 350,
+    "summary": "盼之 · 瑶光沁雪 · 风华值 1,918",
+    "detail": "平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "影合欢",
+    "category": "合欢",
+    "accountId": "ZXBQJB",
+    "fenghua": 1918,
+    "url": "https://www.pzds.com/goodsDetails/ZXBQJB/6",
+    "referenceEstimated": false,
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/cover/20250331/tools_qR9YP0d8_1743411762091.jpg?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZXBQJB.jpg",
+    "coverFiles": [
+      "covers/ZXBQJB.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/cover/20250331/tools_qR9YP0d8_1743411762091.jpg?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/cover/20250331/tools_qR9YP0d8_1743411762091.jpg?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "月合欢 · ZXGQV5",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 499,
+    "reference": 499,
+    "summary": "盼之 · 瑶光沁雪 · 风华值 1,607",
+    "detail": "平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "月合欢",
+    "category": "合欢",
+    "accountId": "ZXGQV5",
+    "fenghua": 1607,
+    "url": "https://www.pzds.com/goodsDetails/ZXGQV5/6",
+    "referenceEstimated": false,
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/cover/20250326/tools_WteeCJ4X_1742955105835.jpg?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZXGQV5.jpg",
+    "coverFiles": [
+      "covers/ZXGQV5.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/cover/20250326/tools_WteeCJ4X_1742955105835.jpg?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/cover/20250326/tools_WteeCJ4X_1742955105835.jpg?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "影合欢 · ZX5ZP6",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 500,
+    "reference": 500,
+    "summary": "盼之 · 瑶光沁雪 · 风华值 1,323",
+    "detail": "平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "影合欢",
+    "category": "合欢",
+    "accountId": "ZX5ZP6",
+    "fenghua": 1323,
+    "url": "https://www.pzds.com/goodsDetails/ZX5ZP6/6",
+    "referenceEstimated": false,
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/cover/20250413/tools_6MQau6wg_1744547749594.jpg?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZX5ZP6.jpg",
+    "coverFiles": [
+      "covers/ZX5ZP6.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/cover/20250413/tools_6MQau6wg_1744547749594.jpg?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/cover/20250413/tools_6MQau6wg_1744547749594.jpg?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "影合欢 · ZX5VUH",
+    "sect": "合欢",
+    "tag": "女号 · 唯我独尊",
+    "price": 250,
+    "reference": 250,
+    "summary": "盼之 · 唯我独尊 · 风华值 1,311",
+    "detail": "平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "唯我独尊",
+    "gender": "女",
+    "profession": "影合欢",
+    "category": "合欢",
+    "accountId": "ZX5VUH",
+    "fenghua": 1311,
+    "url": "https://www.pzds.com/goodsDetails/ZX5VUH/6",
+    "referenceEstimated": false,
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/cover/20250715/tools_7UEEFmtd_1752570558282.jpg?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZX5VUH.jpg",
+    "coverFiles": [
+      "covers/ZX5VUH.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/cover/20250715/tools_7UEEFmtd_1752570558282.jpg?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/cover/20250715/tools_7UEEFmtd_1752570558282.jpg?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "月合欢 · ZXC2WX",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 550,
+    "reference": 550,
+    "summary": "盼之 · 瑶光沁雪 · 风华值 1,019",
+    "detail": "平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "月合欢",
+    "category": "合欢",
+    "accountId": "ZXC2WX",
+    "fenghua": 1019,
+    "url": "https://www.pzds.com/goodsDetails/ZXC2WX/6",
+    "referenceEstimated": false,
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/detail/20250331/lp_jHFPaxFw.png?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZXC2WX.jpg",
+    "coverFiles": [
+      "covers/ZXC2WX.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/detail/20250331/lp_jHFPaxFw.png?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/detail/20250331/lp_jHFPaxFw.png?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "影合欢 · ZXDVQG",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 304,
+    "reference": 304,
+    "summary": "盼之 · 瑶光沁雪 · 风华值 695",
+    "detail": "平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "影合欢",
+    "category": "合欢",
+    "accountId": "ZXDVQG",
+    "fenghua": 695,
+    "url": "https://www.pzds.com/goodsDetails/ZXDVQG/6",
+    "referenceEstimated": false,
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/cover/20250430/tools_Y3zQn5bi_1746000392132.jpg?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZXDVQG.jpg",
+    "coverFiles": [
+      "covers/ZXDVQG.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/cover/20250430/tools_Y3zQn5bi_1746000392132.jpg?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/cover/20250430/tools_Y3zQn5bi_1746000392132.jpg?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "影合欢 · ZXEN14",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 300,
+    "reference": 300,
+    "summary": "盼之 · 瑶光沁雪 · 风华值 647",
+    "detail": "平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "影合欢",
+    "category": "合欢",
+    "accountId": "ZXEN14",
+    "fenghua": 647,
+    "url": "https://www.pzds.com/goodsDetails/ZXEN14/6",
+    "referenceEstimated": false,
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/cover/20250407/tools_ZzNdBI3W_1743992338931.jpg?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZXEN14.jpg",
+    "coverFiles": [
+      "covers/ZXEN14.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/cover/20250407/tools_ZzNdBI3W_1743992338931.jpg?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/cover/20250407/tools_ZzNdBI3W_1743992338931.jpg?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "影合欢 · ZX7B7D",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 600,
+    "reference": 600,
+    "summary": "盼之 · 瑶光沁雪 · 风华值 607",
+    "detail": "平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "影合欢",
+    "category": "合欢",
+    "accountId": "ZX7B7D",
+    "fenghua": 607,
+    "url": "https://www.pzds.com/goodsDetails/ZX7B7D/6",
+    "referenceEstimated": false,
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/cover/20250327/tools_arvZMTDh_1743012261734.jpg?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZX7B7D.jpg",
+    "coverFiles": [
+      "covers/ZX7B7D.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/cover/20250327/tools_arvZMTDh_1743012261734.jpg?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/cover/20250327/tools_arvZMTDh_1743012261734.jpg?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "影合欢 · ZX1GJE",
+    "sect": "合欢",
+    "tag": "女号 · 唯我独尊",
+    "price": 250,
+    "reference": 250,
+    "summary": "盼之 · 唯我独尊 · 风华值 355",
+    "detail": "平台列表按「女＋合欢」筛选；价格与风华取自列表快照。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "唯我独尊",
+    "gender": "女",
+    "profession": "影合欢",
+    "category": "合欢",
+    "accountId": "ZX1GJE",
+    "fenghua": 355,
+    "url": "https://www.pzds.com/goodsDetails/ZX1GJE/6",
+    "referenceEstimated": false,
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/cover/20250715/tools_GklILznu_1752569669142.jpg?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZX1GJE.jpg",
+    "coverFiles": [
+      "covers/ZX1GJE.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/cover/20250715/tools_GklILznu_1752569669142.jpg?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/cover/20250715/tools_GklILznu_1752569669142.jpg?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "影合欢 · 201612578767601",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 200,
+    "reference": 200,
+    "summary": "7881 · 瑶光沁雪 · 风华值 86",
+    "detail": "详情标明性别为女。卖家描述还有一个男青云，排名取女合欢。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "7881",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "影合欢",
+    "category": "合欢",
+    "accountId": "201612578767601",
+    "fenghua": 86,
+    "url": "https://search.7881.com/201612578767601.html",
+    "referenceEstimated": false,
+    "nuwaUsed": 0,
+    "nuwaUnused": 1,
+    "nuwaNote": "7881详情：影合欢标明未使用；卖家称男青云、女合欢各有1颗，此处仅计女合欢。",
+    "coverUrl": "https://userpic.7881.com/temporary/goods/v1/2025/index_v2_1_201612578767601.png?x-oss-process=style/cover&random=201612578767601.1756871830557.0.9834896376734441",
+    "coverLocal": "covers/201612578767601.jpg",
+    "coverFiles": [
+      "covers/201612578767601.jpg"
+    ],
+    "coverGallery": [
+      "https://userpic.7881.com/temporary/goods/v1/2025/index_v2_1_201612578767601.png?x-oss-process=style/cover&random=201612578767601.1756871830557.0.9834896376734441"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://userpic.7881.com/temporary/goods/v1/2025/index_v2_1_201612578767601.png?x-oss-process=style/cover&random=201612578767601.1756871830557.0.9834896376734441",
+    "coverSource": "7881"
+  },
+  {
+    "name": "合欢 · ZX87N4",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 400,
+    "reference": 400,
+    "summary": "盼之 · 瑶光沁雪 · 平台未标风华值",
+    "detail": "平台列表按「女＋合欢」筛选；未见明确风华值，不采用星元等数值。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "合欢",
+    "category": "合欢",
+    "accountId": "ZX87N4",
+    "fenghua": null,
+    "url": "https://www.pzds.com/goodsDetails/ZX87N4/6",
+    "referenceEstimated": false,
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/detail/20250105/ANDROID_67797ee9e4b0d4ccc5134206.jpeg?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZX87N4.jpg",
+    "coverFiles": [
+      "covers/ZX87N4.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/detail/20250105/ANDROID_67797ee9e4b0d4ccc5134206.jpeg?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/detail/20250105/ANDROID_67797ee9e4b0d4ccc5134206.jpeg?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "合欢 · ZX9XHL",
+    "sect": "合欢",
+    "tag": "女号 · 瑶光沁雪",
+    "price": 500,
+    "reference": 500,
+    "summary": "盼之 · 瑶光沁雪 · 平台未标风华值",
+    "detail": "平台列表按「女＋合欢」筛选；未见明确风华值，不采用星元等数值。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "瑶光沁雪",
+    "gender": "女",
+    "profession": "合欢",
+    "category": "合欢",
+    "accountId": "ZX9XHL",
+    "fenghua": null,
+    "url": "https://www.pzds.com/goodsDetails/ZX9XHL/6",
+    "referenceEstimated": false,
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/detail/20241230/PC_6771b69de4b0f3e550d0a1a6.png?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZX9XHL.jpg",
+    "coverFiles": [
+      "covers/ZX9XHL.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/detail/20241230/PC_6771b69de4b0f3e550d0a1a6.png?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/detail/20241230/PC_6771b69de4b0f3e550d0a1a6.png?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  },
+  {
+    "name": "合欢 · ZX5Y7S",
+    "sect": "合欢",
+    "tag": "女号 · 唯我独尊",
+    "price": 555,
+    "reference": 555,
+    "summary": "盼之 · 唯我独尊 · 平台未标风华值",
+    "detail": "平台列表按「女＋合欢」筛选；未见明确风华值，不采用星元等数值。 未采集同类参考价，参考价字段暂取挂牌价，仅为兼容页面。",
+    "platform": "盼之",
+    "server": "唯我独尊",
+    "gender": "女",
+    "profession": "合欢",
+    "category": "合欢",
+    "accountId": "ZX5Y7S",
+    "fenghua": null,
+    "url": "https://www.pzds.com/goodsDetails/ZX5Y7S/6",
+    "referenceEstimated": false,
+    "coverUrl": "https://pzdsoss.pzds.com/c/2/goods/detail/20250102/PC_67761e1de4b0d4ccc50f385b.png?x-oss-process=style/jpg90",
+    "coverLocal": "covers/ZX5Y7S.jpg",
+    "coverFiles": [
+      "covers/ZX5Y7S.jpg"
+    ],
+    "coverGallery": [
+      "https://pzdsoss.pzds.com/c/2/goods/detail/20250102/PC_67761e1de4b0d4ccc50f385b.png?x-oss-process=style/jpg90"
+    ],
+    "coverCount": 1,
+    "coverRemote": "https://pzdsoss.pzds.com/c/2/goods/detail/20250102/PC_67761e1de4b0d4ccc50f385b.png?x-oss-process=style/jpg90",
+    "coverSource": "盼之"
+  }
 ]

@@ -39,13 +39,31 @@ function stones(a) {
   return `<dl class="stones"><div><dt>已用女娲石</dt><dd>${count(a.nuwaUsed)}</dd></div><div><dt>未用女娲石</dt><dd>${count(a.nuwaUnused)}</dd></div></dl>${a.nuwaNote ? `<small class="stone-note">${esc(a.nuwaNote)}</small>` : ''}`;
 }
 function attachCover(banner, a) {
-  if (!a.coverUrl) return;
-  let url; try { url = new URL(a.coverUrl, document.baseURI); } catch { return; }
+  const src = a.coverLocal || a.coverUrl || a.coverRemote;
+  if (!src) return;
+  let url; try { url = new URL(src, document.baseURI); } catch { return; }
   if (url.protocol !== 'https:' && url.origin !== location.origin) return;
   const img = new Image(); img.alt = ''; img.loading = 'lazy'; img.referrerPolicy = 'no-referrer';
   img.onload = () => banner.classList.add('has-cover');
   img.onerror = () => img.remove();
   banner.prepend(img); img.src = url.href;
+}
+function gallery(a) {
+  const files = Array.isArray(a.coverFiles) ? a.coverFiles : [];
+  const remote = Array.isArray(a.coverGallery) ? a.coverGallery : [];
+  if (!files.length && !remote.length) return '';
+  const n = Math.max(files.length, remote.length);
+  const cells = [];
+  for (let i = 0; i < n; i++) {
+    const local = files[i], remoteUrl = remote[i] || '';
+    const href = local || remoteUrl;
+    if (!href) continue;
+    const label = local ? local.split('/').pop() : `图 ${i + 1}`;
+    cells.push(`<a class="shot" href="${esc(href)}" target="_blank" rel="noopener noreferrer" title="${esc(label)}">
+      ${local ? `<img src="${esc(local)}" alt="${esc(label)}" loading="lazy">` : `<img src="${esc(remoteUrl)}" alt="${esc(label)}" loading="lazy" referrerpolicy="no-referrer">`}
+      <span>${esc(label)}</span></a>`);
+  }
+  return `<div class="gallery"><small>实拍图 / ${files.length || remote.length} 张</small><div class="shots">${cells.join('')}</div></div>`;
 }
 function render() {
   const rows = state.list.filter(a => state.sect === '全部' || a.sect === state.sect)
@@ -76,6 +94,7 @@ $('#cards').addEventListener('click', (e) => {
   $('#info').innerHTML = `<p>${a.tag}</p>
     <p><strong>¥ ${a.price.toLocaleString()}</strong> ${hasRef(a) ? `<small>同类参考价 ¥${a.reference.toLocaleString()}</small>` : ''}</p>
     <p>${a.summary}</p>${stones(a)}<p>${a.detail}</p>
+    ${gallery(a)}
     ${meta ? `<p><small>${meta}</small></p>` : ''}
     ${a.url ? `<p><a href="${a.url}" target="_blank" rel="noopener noreferrer">去源平台查看 ↗</a></p>` : ''}`;
   $('#sheet').showModal();
