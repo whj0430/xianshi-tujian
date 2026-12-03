@@ -33,6 +33,20 @@ const SORTS = {
   high: (a, b) => b.price - a.price,
 };
 
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+function stones(a) {
+  const count = n => Number.isSafeInteger(n) && n >= 0 ? `${n} 颗` : '暂无数据';
+  return `<dl class="stones"><div><dt>已用女娲石</dt><dd>${count(a.nuwaUsed)}</dd></div><div><dt>未用女娲石</dt><dd>${count(a.nuwaUnused)}</dd></div></dl>${a.nuwaNote ? `<small class="stone-note">${esc(a.nuwaNote)}</small>` : ''}`;
+}
+function attachCover(banner, a) {
+  if (!a.coverUrl) return;
+  let url; try { url = new URL(a.coverUrl, document.baseURI); } catch { return; }
+  if (url.protocol !== 'https:' && url.origin !== location.origin) return;
+  const img = new Image(); img.alt = ''; img.loading = 'lazy'; img.referrerPolicy = 'no-referrer';
+  img.onload = () => banner.classList.add('has-cover');
+  img.onerror = () => img.remove();
+  banner.prepend(img); img.src = url.href;
+}
 function render() {
   const rows = state.list.filter(a => state.sect === '全部' || a.sect === state.sect)
     .sort(SORTS[state.sort]);
@@ -42,12 +56,13 @@ function render() {
     return `<article style="--color:${colorOf(a)};--art:${artOf(a)}">
       <div class="banner"><small>SECT / 0${i + 1}</small><b>${a.sect}</b><span>${a.tag}</span></div>
       <div class="body"><h3>${a.name}</h3><p>${a.summary}</p>
-        <div class="price"><div><small>展示售价</small><strong>¥ ${a.price.toLocaleString()}</strong></div>
+        ${stones(a)}<div class="price"><div><small>挂牌价</small><strong><em>¥</em>${a.price.toLocaleString()}</strong></div>
         <span class="badge">${hasRef(a) ? `低于参考 ${off}%` : '暂无参考价'}</span></div>
         <div class="tail"><small>${hasRef(a) ? `同类参考价 ¥${a.reference.toLocaleString()}` : '暂无同类参考价'}</small>
         <button type="button" data-name="${a.name}">详情 ↗</button></div>
       </div></article>`;
   }).join('') || '<p>该门派暂无收录。</p>';
+  document.querySelectorAll('#cards .banner').forEach((banner, i) => attachCover(banner, rows[i]));
 }
 
 $('#sort').onchange = (e) => { state.sort = e.target.value; render(); };
@@ -60,7 +75,7 @@ $('#cards').addEventListener('click', (e) => {
   const meta = [a.platform, a.server, a.gender ? a.gender + '号' : '', a.fenghua != null ? `风华 ${a.fenghua.toLocaleString()}` : ''].filter(Boolean).join(' · ');
   $('#info').innerHTML = `<p>${a.tag}</p>
     <p><strong>¥ ${a.price.toLocaleString()}</strong> ${hasRef(a) ? `<small>同类参考价 ¥${a.reference.toLocaleString()}</small>` : ''}</p>
-    <p>${a.summary}</p><p>${a.detail}</p>
+    <p>${a.summary}</p>${stones(a)}<p>${a.detail}</p>
     ${meta ? `<p><small>${meta}</small></p>` : ''}
     ${a.url ? `<p><a href="${a.url}" target="_blank" rel="noopener noreferrer">去源平台查看 ↗</a></p>` : ''}`;
   $('#sheet').showModal();
