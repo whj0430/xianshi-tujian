@@ -63,7 +63,7 @@ function gallery(a) {
       ${local ? `<img src="${esc(local)}" alt="${esc(label)}" loading="lazy">` : `<img src="${esc(remoteUrl)}" alt="${esc(label)}" loading="lazy" referrerpolicy="no-referrer">`}
       <span>${esc(label)}</span></a>`);
   }
-  return `<div class="gallery"><small>实拍图 / ${files.length || remote.length} 张</small><div class="shots">${cells.join('')}</div></div>`;
+  return `<div class="gallery"><small>商品封面 / ${files.length || remote.length} 张</small><div class="shots">${cells.join('')}</div></div>`;
 }
 function render() {
   const rows = state.list.filter(a => state.sect === '全部' || a.sect === state.sect)
